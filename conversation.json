@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "e49694d9",
+      "prompt": "卵をください",
+      "reply": {
+        "text": "ないです",
+        "voice": "assets/voices/会話用/nc148733_ないです.wav",
+        "animation": "idle"
+      }
+    },
+    {
+      "id": "7873b361",
+      "prompt": "じゃあ、牛乳を",
+      "reply": {
+        "text": "ないです",
+        "voice": "assets/voices/会話用/ないです 2.wav",
+        "animation": "idle"
+      }
+    },
+    {
+      "id": "95775772",
+      "prompt": "小麦粉",
+      "reply": {
+        "text": "ない",
+        "voice": "assets/voices/会話用/ない.wav",
+        "animation": "idle"
+      }
+    },
+    {
+      "id": "5fbf163d",
+      "prompt": "辞めたらこの仕事！",
+      "reply": {
+        "text": "しょうがないさ",
+        "voice": "assets/voices/会話用/しょうがないさ.wav",
+        "animation": "idle"
+      }
+    },
+    {
+      "id": "26cbbc8b",
+      "prompt": "じゃあ、それください",
+      "reply": {
+        "text": "まいどあり～",
+        "voice": "assets/voices/会話用/まいどありー.wav",
+        "animation": "idle"
+      }
+    }
+  ]
+}
